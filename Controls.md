@@ -10,7 +10,6 @@
 - **F** to fire you gun (fire a fireball right now)
 
 ### **Mouse:** 
-*Mouse support soon, here is what I want to move to the mouse:*
-- **Move mouse** to aim
+- **Move mouse** to aim *(not implemented yet)*
 - **Left Click** to swing your sword
 - **Right Click** to shoot
